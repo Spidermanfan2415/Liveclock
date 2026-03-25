@@ -1,0 +1,60 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: yellow;
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  background: white;
+  border: 10px solid #333;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  background: #333;
+  border-radius: 5px;
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.hour { width: 8px; height: 60px; z-index: 3; }
+.minute { width: 6px; height: 90px; z-index: 2; }
+.second { width: 2px; height: 100px; background: red; z-index: 1; }
+
+.center-pin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  background: #333;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* Numbers around the clock face */
+.number {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #222;
+  z-index: 6;
+  user-select: none;
+}
